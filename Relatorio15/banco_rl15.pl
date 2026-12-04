@@ -130,6 +130,6 @@ rota_segura(Origem, Destino) :-
     \+ sitiada(Z),
     rota_segura(Z, Destino).
 
-% query 4: a quais cidades solaris chega com segurança? E até forte_cinza, dá?
+% query 4: quais cidades solaris chega com segurança? E até forte_cinza, dá?
 % ?- rota_segura(solaris, D).
 % ?- rota_segura(solaris, forte_cinza).
