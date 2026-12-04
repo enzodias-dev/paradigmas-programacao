@@ -1,3 +1,4 @@
+% pelo oq voces pediram achei melhor colocar tudo em um documento só apenas, aq vão os 4 exercicios junto ao bamco de dados
 % ----------------------------------------------------------
 % RELATÓRIO 15 - BANCO DE DADOS: ROTAS COMERCIAIS DE VALDORIA
 % ---------------------------------------------------------
@@ -84,7 +85,7 @@ banido(sael).
 aliado(R1, R2) :- alianca(R1, R2).
 aliado(R1, R2) :- alianca(R2, R1).
 
-% regra 1 (cont.): mercador aberto a negociar em um reino
+% regra 1 (cont.): mercador apto a negociar em um reino
 mercador_apto(Mercador, Reino) :-
     licenca(Mercador, Reino),
     base(Mercador, Cidade),
@@ -120,7 +121,7 @@ por_meio(Origem, Destino, Meio) :-
 % ?- por_meio(solaris, D, estrada).
 
 
-% regra 4: rota segura (sem passar por cidades sitiadas)
+% regra 4: rota segura, sem passar por cidades que ninguem entra ou passa
 rota_segura(Origem, Destino) :-
     rota(Origem, Destino, _),
     \+ sitiada(Destino).
